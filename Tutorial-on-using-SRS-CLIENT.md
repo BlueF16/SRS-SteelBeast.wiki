@@ -25,6 +25,7 @@ In this mode the "Common PTT" Hotkey is not used and bypassed. Each PTT Switched
 
 # Intercom
 As SRS SB does not connect to Steel Beast, you must provide it with the correct Vehicle ID to match with your vehicle partner. You can change your Vehicle ID from the settings menu. 
+![image](https://github.com/BlueF16/SRS-SteelBeast/assets/20736928/7c10d0a9-1aea-4e6c-bdef-3d9d96d01fad)
 
 Example: Community X designates their vehicle by 11,12,13,14,21,22, etc. . If the Gunner and Commander of Vehicle 14 want to interact via Intercom they must both enter the same number in the Vehicle ID field (14 in this example). The Vehicle ID is arbitrary but it is recommended for communities to establish a numbering scheme easy to follow. 
 
